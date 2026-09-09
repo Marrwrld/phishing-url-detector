@@ -1,0 +1,18 @@
+body {
+    width: 320px;
+    padding: 15px;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    text-align: center;
+}
+
+#url {
+    word-wrap: break-word;
+}
+
+#risk {
+    font-weight: bold;
+    white-space: pre-line;
+}

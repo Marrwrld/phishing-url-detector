@@ -1,0 +1,15 @@
+{
+    "manifest_version":3,
+    "name":"Phishing URL Detector",
+    "version": "1.0",
+    "description": "Analyzes website URLs for characteristics associated with phishing.",
+    "permissions": [
+        "activeTab",
+        "tabs"
+    ],
+    "action": {
+        "default_popup": "popup.html"
+    }
+
+
+}
