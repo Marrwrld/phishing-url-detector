@@ -1,15 +1,23 @@
 {
-    "manifest_version":3,
-    "name":"Phishing URL Detector",
+    "manifest_version": 3,
+    "name": "Phishing URL Detector",
     "version": "1.0",
-    "description": "Analyzes website URLs for characteristics associated with phishing.",
+    "description": "Analyzes website URLs and webpage characteristics for potential phishing indicators.",
+  
     "permissions": [
-        "activeTab",
-        "tabs"
+      "activeTab",
+      "tabs",
+      "storage"
     ],
+  
     "action": {
-        "default_popup": "popup.html"
-    }
-
-
-}
+      "default_popup": "popup.html"
+    },
+  
+    "content_scripts": [
+      {
+        "matches": ["http://*/*", "https://*/*"],
+        "js": ["content.js"]
+      }
+    ]
+  }
